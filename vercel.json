@@ -1,0 +1,13 @@
+{
+  "framework": null,
+  "buildCommand": "npx vite build --config vite.config.ts",
+  "outputDirectory": "dist/public",
+  "installCommand": "npm install",
+  "routes": [
+    { "handle": "filesystem" },
+    { "src": "/api/auth/user", "dest": "/api/auth/user.ts" },
+    { "src": "/api/projects", "dest": "/api/projects/index.ts" },
+    { "src": "/api/projects/(.*)", "dest": "/api/projects/[id].ts" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}

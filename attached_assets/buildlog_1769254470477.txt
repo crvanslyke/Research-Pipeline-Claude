@@ -1,0 +1,42 @@
+05:04:55.403 Running build in Washington, D.C., USA (East) – iad1
+05:04:55.404 Build machine configuration: 2 cores, 8 GB
+05:04:55.536 Cloning github.com/crvanslyke/Research-Pipeline-Vercel (Branch: main, Commit: d10de67)
+05:04:55.537 Previous build caches not available.
+05:04:55.728 Cloning completed: 192.000ms
+05:04:56.099 Running "vercel build"
+05:04:57.081 Vercel CLI 50.4.10
+05:04:57.637 Installing dependencies...
+05:05:01.603 npm warn deprecated @esbuild-kit/esm-loader@2.6.5: Merged into tsx: https://tsx.is
+05:05:01.693 npm warn deprecated @esbuild-kit/core-utils@3.3.2: Merged into tsx: https://tsx.is
+05:05:07.960 
+05:05:07.961 added 477 packages in 10s
+05:05:07.961 
+05:05:07.962 46 packages are looking for funding
+05:05:07.962   run `npm fund` for details
+05:05:08.125 
+05:05:08.126 > rest-express@1.0.0 build
+05:05:08.126 > tsx script/build.ts
+05:05:08.127 
+05:05:08.993 building client...
+05:05:09.205 [36mvite v7.1.12 [32mbuilding for production...[36m[39m
+05:05:09.460 transforming...
+05:05:13.008 [32m✓[39m 1923 modules transformed.
+05:05:13.359 rendering chunks...
+05:05:13.367 [meta-images] no Replit deployment domain found, skipping meta tag updates
+05:05:13.372 computing gzip size...
+05:05:13.390 [2m../dist/public/[22m[32mindex.html                 [39m[1m[2m  1.39 kB[22m[1m[22m[2m │ gzip:   0.57 kB[22m
+05:05:13.391 [2m../dist/public/[22m[2massets/[22m[35mindex-DEITowCm.css  [39m[1m[2m 94.94 kB[22m[1m[22m[2m │ gzip:  15.73 kB[22m
+05:05:13.391 [2m../dist/public/[22m[2massets/[22m[36mindex-DQF_Ruot.js   [39m[1m[2m498.19 kB[22m[1m[22m[2m │ gzip: 147.53 kB[22m
+05:05:13.391 [32m✓ built in 3.97s[39m
+05:05:13.391 building server...
+05:05:13.579 
+05:05:13.583   dist/index.cjs  1.1mb ⚠️
+05:05:13.584 
+05:05:13.584 ⚡ Done in 186ms
+05:05:13.712 Build Completed in /vercel/output [16s]
+05:05:13.741 Deploying outputs...
+05:05:15.877 Deployment completed
+05:05:16.765 Creating build cache...
+05:05:31.634 Created build cache: 14.870s
+05:05:31.636 Uploading build cache [59.32 MB]
+05:05:32.974 Build cache uploaded: 1.338s
